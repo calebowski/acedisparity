@@ -1,15 +1,15 @@
 # Fdb version 4
-["bibtex acedisparity_draft"] 1795183694.78605 "acedisparity_draft.aux" "acedisparity_draft.bbl" "acedisparity_draft" 1795183782.14478 0
-  "./references.bib" 1795179393.83094 48498 1a6d2f765c9b1d5048566954d991a44d ""
+["bibtex acedisparity_draft"] 1796557534.80543 "acedisparity_draft.aux" "acedisparity_draft.bbl" "acedisparity_draft" 1796560177.83283 0
+  "./references.bib" 1795190167.0342 48531 1cdde1dbedb76cdad1a7dfa285b4979d ""
   "/usr/share/texlive/texmf-dist/bibtex/bst/natbib/plainnat.bst" 1233624470 26816 ffe5423d2019860bad9f54bc402fac15 ""
-  "acedisparity_draft.aux" 1795183781.90024 27469 8a7abd96a45890b7532111983a20bbf1 "pdflatex"
+  "acedisparity_draft.aux" 1796560177.61094 27469 5e86cc524d8a4f30577bf651fe6d609b "pdflatex"
   (generated)
   "acedisparity_draft.bbl"
   "acedisparity_draft.blg"
   (rewritten before read)
-["pdflatex"] 1795183781.23288 "/home/caleb/Documents/PhD/acedisparity/Manuscript/draft/acedisparity_draft.tex" "acedisparity_draft.pdf" "acedisparity_draft" 1795183782.14498 0
+["pdflatex"] 1796560176.97745 "/home/caleb/Documents/PhD/acedisparity/Manuscript/draft/acedisparity_draft.tex" "acedisparity_draft.pdf" "acedisparity_draft" 1796560177.83304 0
   "/etc/texmf/web2c/texmf.cnf" 1730844760.28548 475 c0e671620eb5563b2130f56340a5fde8 ""
-  "/home/caleb/Documents/PhD/acedisparity/Manuscript/draft/acedisparity_draft.tex" 1795183781.02225 73942 3eb5412c6a5a915f34a078ef83286d52 ""
+  "/home/caleb/Documents/PhD/acedisparity/Manuscript/draft/acedisparity_draft.tex" 1796560176.766 74030 beb07642d1963216c9f083f194f208e3 ""
   "/usr/share/texlive/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/share/texlive/texmf-dist/fonts/tfm/jknappen/ec/ecbx1000.tfm" 1136768653 3584 2d666ecf6d466d8b007246bc2f94d9da ""
   "/usr/share/texlive/texmf-dist/fonts/tfm/jknappen/ec/ecbx1095.tfm" 1136768653 3584 21b378cca2e40816b0e6d74a4dc98f04 ""
@@ -143,18 +143,18 @@
   "/usr/share/texmf/web2c/texmf.cnf" 1707919699 40399 f2c302f7d2af602abb742093540a5834 ""
   "/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map" 1730844780.91279 5472669 54eaf61a88b6b7896ebd0dac973cb29c ""
   "/var/lib/texmf/web2c/pdftex/pdflatex.fmt" 1730844870 8215263 37da5ff08623ce8426d1176d844cce83 ""
-  "acedisparity_draft.aux" 1795183781.90024 27469 8a7abd96a45890b7532111983a20bbf1 "pdflatex"
-  "acedisparity_draft.bbl" 1795183694.86683 37670 91d159d19d11c25802f09a048606b7ab "bibtex acedisparity_draft"
-  "acedisparity_draft.out" 1795183781.90024 4631 6eab80344559fe16cf8cc75d5b1603c5 "pdflatex"
-  "acedisparity_draft.tex" 1795183781.02225 73942 3eb5412c6a5a915f34a078ef83286d52 ""
+  "acedisparity_draft.aux" 1796560177.61094 27469 5e86cc524d8a4f30577bf651fe6d609b "pdflatex"
+  "acedisparity_draft.bbl" 1796557534.91227 37701 ef34725ab0336552a5ebc7c4c724bc53 "bibtex acedisparity_draft"
+  "acedisparity_draft.out" 1796560177.61194 4631 6eab80344559fe16cf8cc75d5b1603c5 "pdflatex"
+  "acedisparity_draft.tex" 1796560176.766 74030 beb07642d1963216c9f083f194f208e3 ""
   "figures/ACEDisparity_pipeline.pdf" 1794916946.55949 29780 5eb11330a61bc02d4ae18d72997c0410 ""
-  "figures/cont_heatmap.pdf" 1794916946.55949 6822 95ff2034d699f5967bbfeee3f2ce5b64 ""
+  "figures/cont_heatmap.pdf" 1795436575.35243 6830 88676dc19e5418bc7b387e12e252c19d ""
   "figures/continuous_boxplot.pdf" 1794916946.56049 34232 e2393fa2721ba8f4d6d96da24b8ad11c ""
   "figures/discrete_boxplot.pdf" 1794916946.56449 34636 91d251ee9462ceee001983a61c072a29 ""
   "figures/discrete_boxplot_rm_axes.pdf" 1794916946.58249 34531 db26de98afe64dc6f75bd74f193fbad4 ""
-  "figures/discrete_heatmap.pdf" 1794916946.58249 7068 62d8b210114144329b319e6f7ba0e827 ""
-  "supplementary.aux" 1795170073.33532 15656 32493d2980b14588c61528c9fbbee169 ""
-  "supplementary.tex" 1795171958.80738 11827 2e699b9a92c055ecddb807ad0b655f5f ""
+  "figures/discrete_heatmap.pdf" 1795435285.097 7071 9ee73c197df9a0bf373aeefec4e471f8 ""
+  "supplementary.aux" 1795690404.67743 15588 d4ee20ef2f42b9fff286f5e4d603f006 ""
+  "supplementary.tex" 1795690406.82543 11803 d8ad5bbe1f4c9cef6bc68772b22ab178 ""
   (generated)
   "acedisparity_draft.aux"
   "acedisparity_draft.log"

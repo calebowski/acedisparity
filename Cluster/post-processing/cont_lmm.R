@@ -232,7 +232,7 @@ lmm_model <- lmer(log_abs_error ~ model * method * fossil_sampling * metric + tr
 
 # lmm_model_final <- lmer(final_formula, data = results_df_long_filtered)
 
-saveRDS(lmm_model, "../Data/cluster/continuous/lmm/lmm_model_four_way.rds")
+saveRDS(lmm_model, "../Data/continuous/lmm/lmm_model_four_way.rds")
 lmm_model <- readRDS("../Data/continuous/lmm/lmm_model_four_way.rds")
 
 
@@ -464,7 +464,7 @@ p <- ggplot(plot_df, aes(x = fossil_sampling, y = method, fill = e_emmean)) +
       coord_equal(expand = FALSE) +
       scale_y_discrete(limits = rev)
 
-ggsave("../../Manuscript/draft/figures/cont_heatmap.pdf", p, "pdf", width = 129, height = 40.4, units = "mm")
+ggsave("../../Manuscript/draft/figures/cont_heatmap.pdf", p, "pdf", width = 166, height = 43.834, units = "mm")
 
 
 

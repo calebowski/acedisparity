@@ -415,13 +415,13 @@ p <- ggplot(plot_df, aes(x = fossil_sampling, y = method, fill = e_emmean)) +
       coord_equal(expand = FALSE) +
       scale_y_discrete(limits = rev)
 
-ggsave("../../Manuscript/draft/figures/discrete_heatmap.pdf", p, "pdf", width = 129, height = 40.4, units = "mm")
+ggsave("../../Manuscript/draft/figures/discrete_heatmap.pdf", p, "pdf", width = 166, height = 43.834, units = "mm")
 
 
 ```
 
 
-# Weighted Continuous linear mixed model
+# Weighted Discrete linear mixed model
 This lmm instead includes the entire distribution of the pre/post-ordination dist method and weights each point 1/100th of the correspondoing point estimate.
 
 ## Reassamble df and add weights

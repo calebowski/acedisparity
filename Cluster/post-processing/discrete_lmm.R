@@ -544,7 +544,7 @@ p <- ggplot(plot_df, aes(x = fossil_sampling, y = method, fill = e_emmean)) +
 #       coord_equal() +
 #       scale_y_discrete(limits = rev)
 
-ggsave("../../Manuscript/draft/figures/discrete_heatmap.pdf", p, "pdf", width = 10, height = 4, units = "in")
+ggsave("../../Manuscript/draft/figures/discrete_heatmap.pdf", p, "pdf", width = 129, height = 43.834, units = "mm")
 
 
 ########################################################################################################################

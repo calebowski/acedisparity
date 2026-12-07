@@ -29,16 +29,23 @@
 
 \title{When does ancestral state estimation improve disparity analyses? A simulation-based evaluation}
 
+% \author{
+%   Caleb N. Scutt\textsuperscript{1,2*} \href{https://orcid.org/0009-0009-2810-3427}
+%        {(\mbox{ORCID: 0009-0009-2810-3427})},\\
+%   Natalie Cooper\textsuperscript{2} \href{https://orcid.org/0000-0003-4919-8655}
+%        {(\mbox{ORCID: 0000-0003-4919-8655})},\\
+%   Gavin H. Thomas\textsuperscript{1}
+%   \href{https://orcid.org/0000-0002-1982-6051}
+%        {(\mbox{ORCID: 0000-0002-1982-6051})x}, \\
+%   Thomas Guillerme\textsuperscript{1}\href{https://orcid.org/0000-0003-4325-1275}
+%        {(\mbox{ORCID: 0000-0003-4325-1275})}
+% }
+
 \author{
-  Caleb N. Scutt\textsuperscript{1,2*} \href{https://orcid.org/0009-0009-2810-3427}
-       {(\mbox{ORCID: 0009-0009-2810-3427})},\\
-  Natalie Cooper\textsuperscript{2} \href{https://orcid.org/0000-0003-4919-8655}
-       {(\mbox{ORCID: 0000-0003-4919-8655})},\\
-  Gavin H. Thomas\textsuperscript{1}
-  \href{https://orcid.org/0000-0002-1982-6051}
-       {(\mbox{ORCID: 0000-0002-1982-6051})}, \\
-  Thomas Guillerme\textsuperscript{1}\href{https://orcid.org/0000-0003-4325-1275}
-       {(\mbox{ORCID: 0000-0003-4325-1275})}
+  Caleb N. Scutt\textsuperscript{1,2*},
+  Natalie Cooper\textsuperscript{2},
+  Gavin H. Thomas\textsuperscript{1},
+  Thomas Guillerme\textsuperscript{1}
 }
 
 \date{}
@@ -140,7 +147,7 @@ This fraction of extinction ($\mu = 0.9$) produces trees that match our expectat
 % This fraction of extinction ($\mu = 0.9$) produces trees that match our expectation of substantial extinct diversity based on the fossil record.
 We generated three sets of 100 birth-death trees with these parameters until the simulations reached 50, 100 or 150 extant taxa, with maximum tree size of 500, 1000 and 1500 tips, respectively (\autoref{fig:tree sizes}).
 The randomness of the birth-death model meant some simulated trees contained only extinct taxa, so we re-ran each individual simulation until we obtained the desired number of extant taxa.
-This meant that although the parameters were set to $\lambda = 1$ and $\mu = 0.9$, the effective parameters slightly deviated from these input values (\autoref{fig:net div overall trees}).
+This meant that although the parameters were set to $\lambda = 1$ and $\mu = 0.9$, the realised rates slightly deviated from these input values (\autoref{fig:net div overall trees}).
 Mean net diversification across all simulated trees was $0.30\pm0.09$.
 Constant birth-death parameters meant that the simulated trees were highly symmetrical (\autoref{fig:main trees colless dist}; \citealp{khurana2024limits}).
 Given that empirical phylogenies tend to be imbalanced \citep{mooers1997inferring, harcourt2001imbalance}, we simulated 100 birth-death trees with maximum tree size of 50 extant and 500 total tips with high asymmetry and ran the same pipeline (\autoref{fig:assymetrical trees colless dist}, \autoref{fig:pipeline}).
@@ -624,11 +631,11 @@ Based on these findings, we recommend the following guidelines for the use of an
 
 \section*{Acknowledgments}
 
-We thank Peter Wagner and Joseph Keating for their thoughtful and helpful reviews, Robin Beck, Russell Garwood and Vera Weisbecker for discussions, the IT team at the University of Sheffield for the use of Stanage HPC. TG acknowledges funding from NERC-UKRI Grant NE/X016781/1.
+We thank Robin Beck, Russell Garwood and Vera Weisbecker for discussions and the IT team at the University of Sheffield for the use of Stanage HPC. TG acknowledges funding from NERC-UKRI Grant NE/X016781/1.
 
 \section*{Supporting information}
 \texttt{Supplementary.pdf} contains supplementary figures S1-S15.
-Data S1 \& S2 contain Excel 2007 files detailing the one way and three-way linear mixed-effects model outputs referenced in the text for continuous and discrete traits, respectively.
+Data S1 \& S2 are Excel 2007 files detailing the one-way estimation method and three-way linear mixed-effects model post-hoc analysis outputs referenced in the text for continuous and discrete traits, respectively.
 
 \section*{Author Contributions}
 
@@ -637,7 +644,7 @@ Data S1 \& S2 contain Excel 2007 files detailing the one way and three-way linea
 \section*{Data Availability}
 
 The code to reproduce the analyses is available here \url{https://github.com/calebowski/acedisparity} \citep{caleb_scutt_2026_24373292}.
-Data are available at \url{http://datadryad.org/share/LINK_NOT_FOR_PUBLICATION/GgPGMvjbjKZk85ivFKdvPcWkortHVP-bLC3qY6Oe_to} \citep{Scutt2026_dataset}.
+Data are available at \url{https://doi.org/10.5061/dryad.280gb5n4p } \citep{Scutt2026_dataset}.
 
 \section*{Competing Interests}
 
