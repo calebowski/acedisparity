@@ -38,7 +38,7 @@ remove.fossil <- function(trees, matrices, type = c("discrete", "continuous")) {
   return(living_matrices)
 }
 
-
+## this function runs fossil sampling simulation for the "terminal-only" fossil sampling scheme
 fossil.pres <- function(trees, matrices, preservation = c(0.05, 0.15, 0.5, 1.0), type = c("discrete", "continuous"), seed = NULL) {
   process.fossil <- function(tree, matrix, type, seed) {
     ages <- tree.age(tree)
@@ -178,7 +178,7 @@ fossil.pres <- function(trees, matrices, preservation = c(0.05, 0.15, 0.5, 1.0),
 #   return(fossil_matrices)
 # }
 
-## This function samples nodes and tips ("tips+nodes" fossil sampling scheme)
+## This function samples internal nodes and tips ("terminal+internal" fossil sampling scheme)
 fossil.pres.alt <- function(trees, matrices, preservation = c(0.05, 0.15, 0.5, 1.0), type = c("discrete", "continuous"), seed = NULL) {
   process.fossil.alt <- function(tree, matrix, type, seed) {
     ages <- tree.age(tree)

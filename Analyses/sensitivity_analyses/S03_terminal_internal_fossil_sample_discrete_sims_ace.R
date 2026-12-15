@@ -1,4 +1,4 @@
-## This script is for the alternative "tips+nodes" fossil sampling scheme. If using this scheme run this script instead of `02_continuous_sims_ace.R` script
+## This script is for the alternative "terminal+internal" fossil sampling scheme. If using this scheme run this script instead of `02_continuous_sims_ace.R` script
 
 library(treats)
 if(packageVersion("treats") != "1.1.7") {
